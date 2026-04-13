@@ -1,0 +1,55 @@
+{
+  "id": "bank-product-matcher-agent",
+  "slug": "bank-product-matcher-agent",
+  "name": "Bank Product Matcher Agent",
+  "subtitle": "助贷经理型 Agent，严格按内置表格推荐银行与卡点",
+  "description": "面向银行抵押、担保兜底和线上企业贷场景的助贷经理型 Agent。严格依据内置产品库 Excel 对客户画像做筛选，输出最优银行、备选银行、卡点与产权提示，不补充表外经验。",
+  "version": "0.1.4",
+  "author": "Waylon",
+  "author_id": "waylon",
+  "license": "Private",
+  "price": 0,
+  "currency": "CNY",
+  "category": "finance",
+  "tags": [
+    "bank",
+    "mortgage",
+    "loan",
+    "workbook",
+    "matching"
+  ],
+  "icon": "",
+  "screenshots": [],
+  "openclaw_version": ">=2026.4.11",
+  "entry_files": [
+    "SOUL.md",
+    "IDENTITY.md",
+    "AGENTS.md",
+    "USER.md",
+    "BOOTSTRAP.md",
+    "HEARTBEAT.md",
+    "MEMORY.md"
+  ],
+  "skills": [
+    {
+      "id": "bank-matching-from-workbook",
+      "version": "^1.0.0",
+      "required": true
+    }
+  ],
+  "skill_registry": [
+    {
+      "id": "bank-matching-from-workbook",
+      "version": "^1.0.0",
+      "required": true,
+      "local_path": "skills/bank-matching-from-workbook.md"
+    }
+  ],
+  "artifacts": {
+    "workbook": "skills/bank-matching-from-workbook/data/产品中心产品库1.xlsx",
+    "matcher": "skills/bank-matching-from-workbook/scripts/match_bank_products.py",
+    "python_deps_installer": "skills/bank-matching-from-workbook/scripts/install_python_deps.sh"
+  },
+  "packed_at": "2026-04-13T09:30:00Z",
+  "packaged_by": "openclaw-pro-packager"
+}

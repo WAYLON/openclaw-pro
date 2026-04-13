@@ -1,0 +1,23 @@
+{
+  "product_type": "银行抵押零售",
+  "amount_wan": 1100,
+  "property_type": "70年公寓",
+  "region": "东城",
+  "property_age_years": 36,
+  "area_sqm": 125,
+  "is_second_mortgage": false,
+  "company_age_months": 12,
+  "is_new_change": false,
+  "shareholding_percent": 40,
+  "has_real_business": false,
+  "borrower_age": 50,
+  "annual_flow_wan": 600,
+  "query_count_6m": 10,
+  "current_overdue": false,
+  "has_online_loans": false,
+  "current_liability_wan": 1050,
+  "company_owned_property": true,
+  "new_deed": true,
+  "different_borrower_owner": true,
+  "upstream_mortgage": true
+}

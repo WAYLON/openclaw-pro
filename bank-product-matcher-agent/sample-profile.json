@@ -1,0 +1,19 @@
+{
+  "product_type": "银行抵押零售",
+  "amount_wan": 800,
+  "property_type": "住宅",
+  "region": "朝阳",
+  "property_age_years": 18,
+  "area_sqm": 90,
+  "is_second_mortgage": false,
+  "company_age_months": 12,
+  "is_new_change": false,
+  "shareholding_percent": 30,
+  "has_real_business": true,
+  "borrower_age": 45,
+  "mortgagor_age": 45,
+  "annual_flow_wan": 500,
+  "query_count_6m": 4,
+  "current_overdue": false,
+  "has_online_loans": false
+}
